@@ -2,7 +2,7 @@
 
 ![](https://komarev.com/ghpvc/?username=vinnikuse&color=blue)
 
-Eu sou o Vinnicius Kuse, Sou um programador Front End, atualmente estou fazendo projetos com:
+Eu sou o Vinnicius Kuse, Estudo na Escola <strong>DevClub</strong> Sou um programador Front End, atualmente estou fazendo projetos com:
 <br>
 <br>
   - <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML-5">
